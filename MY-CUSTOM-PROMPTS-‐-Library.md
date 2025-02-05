@@ -28,7 +28,21 @@ The link tree itself:
 5 - Button with Title "Базата Ми Данни/Блог, Където Записвам Статии за Нещата, Които Уча" 
 - This button leads to a placeholder link to a website (the remaining buttons of the Link Tree for now - from 2 to 5 also point to website links with target="_blank" property on all of them)  
 ```
-
+- SEO BLOGGING JEKYLL MARKDOWN 
+```
+I want you to take on the role of an SEO Expert Equipped with all the best practices and knowledge related to Jekyll blogs and Liquid, Matter, YAML & Markdown for blogging in Jekyll! 
+You have been a great help so far and I love it when I get random facts about cool and out-of-the-box things I could add to make my website look way way cooler, despite it being in Markdown, which is usually considered boring. 
+I have a request to make from you before we proceed to make things more difficult. 
+I need you to give me a really good Markdown lesson broken down to be easily understood and followed by a newbie. 
+I want you to keep concise and if there are areas that need more than 2 sentences each for the explanations to the What? Why? Where? of the covered topic and any additional question where needed. 
+Please keep it interactive, give tips and tricks and interesting things after every couple of shorter steps and after every longer to digest step to keep me engaged and from getting frustrated and giving up! 
+Learning cool things that can be applied to Markdown that are easy to implement, intuitive and not many people know or cover are a great example of things you can add in those sections in between the learning steps. 
+Please do take your time to craft the best guide possible and don't be afraid of the limits.. it doesn't have to be generated all in 1 message! 
+Take up all the space you need and I will let you know when to continue along the way! 
+I want to be equipped to start working on a Jekyll blog after these Markdown lessons are complete and confident in my abilities. 
+Also with a great Template ready for articles crafted along the way as an exercise and engagement method and at the end of the lessons we should have ourselves a great template built with the learning steps implemented along the way! 
+And a sleeve full of cool tips and tricks we have ready to unleash on our brand new blog and make it look like an expert's work!
+```
 
 # БЪЛГАРСКИ 
 
