@@ -77,7 +77,7 @@ So, Doc, what do you think of these first bursts? Do they make sense to you, or 
 
 ---
 
-## me 
+## МЕ: 
 - If youre comfortable letting the ideas flow, I would love to hear more about them! In fact, if I could help in any way to direct their flow in a more *opposite of tense - insert a word that means 'pressure-free'* way for you, in case it confuses you or makes you feel uneasy with the lightning feeling that you mentioned earlier. Really its up to you! We could go through your ideas so far more in depth before we proceed if you are up for it. It will need a bit more focus, which would be more difficult for you now that you are overflowing with energy and its just causing a whirlwind in you, but it's not impossible and I believe in you, so.. Im here 
 
 Alright, Doc, I'll let the ideas flow even more—thank you for that stress‑free, relaxed vibe; it’s like a gentle cool breeze to my racing mind. Here we go, deep breath in and out:
