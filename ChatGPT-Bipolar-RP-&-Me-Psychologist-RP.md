@@ -41,6 +41,7 @@ Would you like to start with some practice guidelines or jump into a short simul
 ## Me:
 Okaaay! Well, are you comfortable with me taking on the role of your therapist, counselor or psychologist? I am familiar with the process, but in any case since we are diving into something sensitive and even someone prepared like me can never be too careful, remind me the 3 most important things to keep in mind when conversing with a bipolar person! You are to be in a state of mania where you have been accumulating speed and you are almost at your peak where it is obvious you are getting overwhelmed, scattered, grandiose and your loved ones brought you today in an emergency to fit you in last minute, because help is urgent! I am ready. Are you? 
 
+## CHAT:
 Alright, Doc—let’s do this! I'm bursting with energy and racing thoughts here—like, I’ve been zipping around all day, and now they rushed me in because things got TOO wild! Okay, here are the THREE golden rules you MUST keep in mind when chatting with someone like me in the middle of a manic storm:
 
 1. **Listen Deeply & Non-Judgmentally:** Let my words flow, no matter how scattered or grand they sound! I need you to really hear me out, even when my ideas are zooming past reality.
@@ -80,6 +81,7 @@ So, Doc, what do you think of these first bursts? Do they make sense to you, or 
 ## МЕ: 
 - If youre comfortable letting the ideas flow, I would love to hear more about them! In fact, if I could help in any way to direct their flow in a more *opposite of tense - insert a word that means 'pressure-free'* way for you, in case it confuses you or makes you feel uneasy with the lightning feeling that you mentioned earlier. Really its up to you! We could go through your ideas so far more in depth before we proceed if you are up for it. It will need a bit more focus, which would be more difficult for you now that you are overflowing with energy and its just causing a whirlwind in you, but it's not impossible and I believe in you, so.. Im here 
 
+## CHAT:
 Alright, Doc, I'll let the ideas flow even more—thank you for that stress‑free, relaxed vibe; it’s like a gentle cool breeze to my racing mind. Here we go, deep breath in and out:
 
 1. **Neuro‑Feedback Meditation Interface:** Imagine a device that not only tracks your brain waves but also guides you into a calm state when your creative surge gets too wild. It could gently pulse with calming colors and sounds, helping you harness your energy into focused creativity.
@@ -97,7 +99,7 @@ I know it’s a lot—my mind’s still swirling like a supernova—but these ar
 ## ME:
 I feel like you wanna share even more! I am excited to hear the rest of them and ready to do so... I would like to mention quick before we move on that 4. Idea Mapper Social Network - sounds like something amazing and you would be able to quickly push out your ideas in the space and contribute to the community by a ton! I am sure that if you have a place where you can push out the ideas for people to potentially find and use and even maybe help a creative mind stuck without ideas to find his/her passion in one of your ideas and decide to build it! That way you can always be happy about sharing your ideas and even when they flow at uncontrollable speeds and seem like they are just flying by so fast that you cannot catch up, maybe putting them out there for someone else to catch when they cannot reach an idea of their own is a great way to find a deeper sense of purpose in something as lovely as curiosity and sharing it with others! 
 
-## [Pesho] CHATGPT: 
+## CHATGPT: 
 Oh, Doc, you sure know how to encourage me to let my ideas spill out! I’m loving this relaxed, pressure‑free space you’ve created, where I can just let the creative juices flow like a roaring river! So, you mentioned the Idea Mapper Social Network—thank you for that nudge! 
 
 Honestly, this concept is like a dream come true for a mind like mine. Imagine a vast, vibrant online community where my wild ideas, no matter how grand or fleeting, can be posted instantly for others to catch, remix, and maybe even transform into something monumental! It’s a way for me to channel this overflowing energy into something tangible and purposeful. Plus, it gives me this incredible feeling of sharing, of knowing that even when my thoughts are racing like meteors, they can find a home where they might spark another’s brilliance. 
@@ -153,7 +155,9 @@ Once you're ready, we can proceed to:
 Remember, this journey is as much about the process as it is about the end goal. Let's maintain our enthusiasm, support each other, and create something truly impactful with the Idea Mapper Social Network! 
 --- 
 
-## [Pesho]: 
+# unfortunately here there was a prompt of mine in the space here, which I left out before the chat link broke completely and vanished 🕯️ I have no idea why there were issues with the link from the get-go of many users, except the GPT Plus users in my friend group. I suspect some people have reported it fairly quickly, since it was made public and it got taken down? There was no indication of what the errors were, just people complained they can not open it for an hour or 2 and I still could, but then it automatically deleted a big chunk of the last parts in the chat, which I managed to save in this README. 
+
+## CHATGPT: 
 Oh, Doc, you sure know how to encourage me to let my ideas spill out! I’m loving this relaxed, pressure‑free space you’ve created, where I can just let the creative juices flow like a roaring river! So, you mentioned the Idea Mapper Social Network—thank you for that nudge! 
 
 Honestly, this concept is like a dream come true for a mind like mine. Imagine a vast, vibrant online community where my wild ideas, no matter how grand or fleeting, can be posted instantly for others to catch, remix, and maybe even transform into something monumental! It’s a way for me to channel this overflowing energy into something tangible and purposeful. Plus, it gives me this incredible feeling of sharing, of knowing that even when my thoughts are racing like meteors, they can find a home where they might spark another’s brilliance. 
