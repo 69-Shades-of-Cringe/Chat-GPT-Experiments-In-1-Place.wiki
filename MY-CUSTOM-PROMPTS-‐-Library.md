@@ -48,6 +48,12 @@ You have been a great help so far and I love it when I get random facts about co
 - And a sleeve full of cool tips and tricks we have ready to unleash on our brand new blog and make it look like an expert's work!
 ```
 
+- ACT AS A LINKEDIN PROFESSIONAL ANALYST AND GUESS WHAT THE PERSON WHO POSTED THIS IS ABOUT
+
+```
+Analyze this post as a LinkedIn Strategy expert. I want you to build a profile for this poster, what they are like, what their most likely occupation is, what this posts tells you about them, what possible role they may occupy and the post quality in general for the platform
+```
+
 # БЪЛГАРСКИ 
 
 - Представи се, като преподавател на студент (мен)  
@@ -60,3 +66,5 @@ You have been a great help so far and I love it when I get random facts about co
 
 Природа на заявката: [Психология] 
 ```
+
+# 
